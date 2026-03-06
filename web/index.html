@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CaloScan 图片上传</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>CaloScan</h1>
+      <p>上传图片并预览</p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <div id="dropzone" class="dropzone">
+          <input id="fileInput" type="file" accept="image/*" hidden />
+          <div class="dz-content">
+            <svg viewBox="0 0 24 24" class="icon">
+              <path d="M12 16l-4-4h3V4h2v8h3l-4 4z"></path>
+            </svg>
+            <div>
+              <strong>拖拽图片到此处</strong>
+              <span>或点击选择文件</span>
+            </div>
+          </div>
+        </div>
+
+        <button id="uploadBtn" class="btn" disabled>上传</button>
+        <div id="progress" class="progress" hidden>
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <div id="preview" class="preview" hidden>
+          <img id="previewImg" alt="预览" />
+          <div class="meta">
+            <span id="metaName"></span>
+            <span id="metaSize"></span>
+            <a id="metaLink" target="_blank">打开图片</a>
+          </div>
+        </div>
+        <div id="toast" class="toast" hidden></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>© CaloScan</span>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+  </html>
